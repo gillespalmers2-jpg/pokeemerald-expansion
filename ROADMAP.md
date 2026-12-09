@@ -41,7 +41,8 @@ Status: `[ ]` not started, `[~]` in progress, `[x]` done.
 - [x] Battle background palettes: crater lake, terraces and ruins.
 - [x] Tileset palette variants: Brinewatch, Terracove and Oldbell.
 - [ ] Use the variants in the first Vethara map layouts.
-- [ ] UI polish.
+- [x] Text windows: navy border, pale gold rim.
+- [ ] Pokédex header and battle HUD.
 
 ## Stage 6 — Identity
 - [ ] New game title and title-screen text.

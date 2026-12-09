@@ -29,6 +29,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Battle environment palettes: pond water to crater-lake teal, rock to terraces
   ochre, cave to ruins violet. This affects every battle that uses those three
   Emerald environments.
+- Text windows: standard dialogue box and battle message box now use a navy
+  border with a pale gold inner rim and a warm white fill. Text colours are
+  unchanged.
 - `ROADMAP.md` and `DESIGN.md`: graphics inserted as Stage 5; later stages
   renumbered.
 
@@ -44,6 +47,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Tileset variants: the three folders contain valid 16-colour palette sets,
   but no layout uses them yet, so the build does not compile them and the ROM
   is unchanged. Preview: `docs/stage5-tileset-variants.png`.
+- Text windows: both palettes stay 16 colours and build cleanly. Review mock:
+  `docs/stage5-textbox.png`. The game font is not shown; not seen in-game.
 - Review previews: `docs/stage5-defect-fixes.png` and
   `docs/stage5-title-wordmark.png`. Not yet seen in a running battle or on the
   running title screen.

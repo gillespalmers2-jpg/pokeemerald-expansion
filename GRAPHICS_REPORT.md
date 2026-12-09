@@ -101,6 +101,15 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
   is unchanged. Registering them belongs to the first Vethara map layouts.
 - Preview: `docs/stage5-tileset-variants.png` (metatile sheets, before/after).
 
+### Text windows (5E)
+
+- `std.png` keeps its 9-slice shape; `text_pal3.pal` now maps the outer border
+  to deep navy, the inner rim to pale gold and the fill to warm white.
+- `message_box.png` uses the same navy/gold scheme for the battle message box.
+  This palette also covers the speaker name box.
+- Text colours and the font palette are unchanged.
+- Preview: `docs/stage5-textbox.png` (mock dialogue with a desktop font).
+
 ## 4. Verification
 
 - `./build.sh`: passes after both batches.
@@ -124,6 +133,7 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 | 5B | Fix the two sprite defects | Done |
 | 5C | Identity art: title wordmark and cast recolours done; starter art kept (already good) | Done |
 | 5D | Environment kit: battle palettes and three tileset variants done; layout use pending | Done (kit) |
+| 5E | UI polish: text windows done; Pokédex header and battle HUD next | In progress |
 | 5E | UI polish: text box frame, battle UI accents, Pokédex header | Proposed |
 
 Rules for every later asset are in `ART_DIRECTION.md`.
