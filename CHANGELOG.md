@@ -5,6 +5,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (Stage 4 — Battle system)
+- `BATTLE_SYSTEM_REPORT.md`: audit of all battle systems, the four gimmicks
+  and the known edge cases.
+- `test/battle/gimmick/all_gimmicks.c`: three cross-gimmick double-battle
+  tests (all four gimmicks in one battle, Mega + Tera on one side, Z + Dynamax
+  on one side).
+
+### Checked (Stage 4)
+- Mega Evolution tests 15/15, Z-Moves 55/58, Dynamax 84/87, Terastal 44/44.
+  Unpassed cases are marked `KNOWN_FAILING` or `TO_DO` in the source.
+- New cross-gimmick tests 3/3 pass.
+- Full suite: 6,109 tests, 5,689 passed, 393 TO_DO, 18 known failing,
+  9 expected failing, 0 failures (14 minutes).
+- No engine, species or save data changed.
+
 ### Added (Stage 3 — Pokédex completeness)
 - `POKEDEX_REPORT.md`: full audit of species, forms, art, cries and
 descriptions, with sources and the unreleased Gen 10 starters.

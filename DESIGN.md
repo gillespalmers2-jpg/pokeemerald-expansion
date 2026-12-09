@@ -1,7 +1,7 @@
 # Vethara — Design Document
 
 This document records the approved vision. It grows in stages. The current
-stage is **Stage 4 (identity)**. Story details marked *draft* are not final.
+stage is **Stage 5 (identity)**. Story details marked *draft* are not final.
 
 ## 1. Vision
 
