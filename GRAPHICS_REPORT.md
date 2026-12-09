@@ -110,6 +110,18 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 - Text colours and the font palette are unchanged.
 - Preview: `docs/stage5-textbox.png` (mock dialogue with a desktop font).
 
+### Pokédex and battle HUD (5E)
+
+- Pokédex palette 0 in `bg_hoenn.pal` and `bg_national.pal` moves from green
+  to deep teal, with gold accents. The white header banner, black title and
+  list text colours are unchanged.
+- The battle healthbox and ball status bar share
+  `graphics/battle_interface/ball_status_bar.png`; its frame moves from green
+  to navy with a gold highlight. HP, EXP and status colours are unchanged, so
+  the bars keep their meaning.
+- Preview: `docs/stage5-ui.png` (tile atlas header and healthbox sprite, not a
+  full screen).
+
 ## 4. Verification
 
 - `./build.sh`: passes after both batches.
@@ -133,8 +145,7 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 | 5B | Fix the two sprite defects | Done |
 | 5C | Identity art: title wordmark and cast recolours done; starter art kept (already good) | Done |
 | 5D | Environment kit: battle palettes and three tileset variants done; layout use pending | Done (kit) |
-| 5E | UI polish: text windows done; Pokédex header and battle HUD next | In progress |
-| 5E | UI polish: text box frame, battle UI accents, Pokédex header | Proposed |
+| 5E | UI polish: text windows, Pokédex and battle HUD done | Done |
 
 Rules for every later asset are in `ART_DIRECTION.md`.
 
@@ -158,3 +169,16 @@ Rules for every later asset are in `ART_DIRECTION.md`.
 - Large original tilesets and battle backgrounds need a human pixel artist or
   credited community art. Generated images do not meet the 16-colour,
   tile-aligned, consistent-style requirement.
+
+## 8. Stage 5 result
+
+- Done: sprite defects, title wordmark, cast recolours, battle environment
+  palettes, three tileset palette variants, text windows, Pokédex palette and
+  battle HUD.
+- Kept: the 1,025-species art set, 1,026 battle animations and the official
+  tilesets. Only defects were redrawn; no AI-generated final art.
+- Carried into Stage 6: register and use the Brinewatch, Terracove and Oldbell
+  tilesets in the first Vethara layouts.
+- Not verified in a running game. All checks were builds and PNG or tile-atlas
+  previews.
+- ROM: 27,080,968 B of 32 MB (80.71%), 6.2 MB free.

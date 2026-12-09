@@ -40,11 +40,11 @@ Status: `[ ]` not started, `[~]` in progress, `[x]` done.
 - [x] Title wordmark and cast recolours (player, rival, professor).
 - [x] Battle background palettes: crater lake, terraces and ruins.
 - [x] Tileset palette variants: Brinewatch, Terracove and Oldbell.
-- [ ] Use the variants in the first Vethara map layouts.
 - [x] Text windows: navy border, pale gold rim.
-- [ ] Pokédex header and battle HUD.
+- [x] Pokédex header and battle HUD: teal and navy with gold accents.
 
 ## Stage 6 — Identity
+- [ ] Use the Brinewatch, Terracove and Oldbell tilesets in the first layouts.
 - [ ] New game title and title-screen text.
 - [ ] Region name Vethara in game text and Pokédex.
 - [ ] Starters: Rowlet, Fennekin, Totodile in the lab.

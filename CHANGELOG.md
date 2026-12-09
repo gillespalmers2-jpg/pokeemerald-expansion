@@ -32,6 +32,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Text windows: standard dialogue box and battle message box now use a navy
   border with a pale gold inner rim and a warm white fill. Text colours are
   unchanged.
+- Pokédex: the first background palette (Hoenn and National) shifts from green
+  to deep teal with gold accents. The header banner and text colours are
+  unchanged.
+- Battle HUD: the healthbox and ball status bar frame shifts from green to navy
+  with a gold highlight. HP, EXP and status colours are unchanged.
 - `ROADMAP.md` and `DESIGN.md`: graphics inserted as Stage 5; later stages
   renumbered.
 
@@ -49,6 +54,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   is unchanged. Preview: `docs/stage5-tileset-variants.png`.
 - Text windows: both palettes stay 16 colours and build cleanly. Review mock:
   `docs/stage5-textbox.png`. The game font is not shown; not seen in-game.
+- Pokédex and battle HUD: both palette files remain complete and build cleanly.
+  Review `docs/stage5-ui.png` (tile atlas and healthbox sprite, not a full
+  screen). Not seen in-game.
+
+### Stage 5 result
+- Complete: the two sprite defects, Vethara title wordmark, cast recolours,
+  battle environment palettes, three tileset palette variants, text windows,
+  Pokédex palette and battle HUD.
+- Kept: the 1,025-species art set, 1,026 battle animations and the official
+  tilesets. No AI-generated final art was added.
+- Carried to Stage 6: use the Brinewatch, Terracove and Oldbell tilesets in the
+  first Vethara layouts.
+- Build passes; not checked in a running game. ROM 27,080,968 B of 32 MB
+  (80.71%), 6.2 MB free.
 - Review previews: `docs/stage5-defect-fixes.png` and
   `docs/stage5-title-wordmark.png`. Not yet seen in a running battle or on the
   running title screen.
