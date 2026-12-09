@@ -30,8 +30,8 @@ screenshots.
   Badge, TM Rock Tomb and a working exit.
 - Tidebound Cave, entered from the Brinewatch harbour edge, with its own cave
   encounter table (Woobat, Roggenrola, Mawile, Sableye, levels 5–8).
-- Ring Tide Overlook sign on Tideline Path and a Tidebound Cave sign in
-  Brinewatch.
+- Ring Tide Overlook sign on Tideline Path, a visible Tidebound Cave mouth
+  and a cave sign in Brinewatch.
 - New-game spawn moved to Brinewatch.
 - `tools/render_map.py` and `tools/validate_region.py` for previews and checks.
 
@@ -49,7 +49,6 @@ The map renders are also not collision or event tests.
 
 ## Still to do before Section 1 is complete
 
-- Add a visible cave-mouth tile rather than an edge warp.
 - Build the custom 25×40 Route 1 and 30×30 Terracove layouts.
 - Add Vethara region-map sections and names.
 - Run the manual walkthrough checklist in `REGION_DESIGN.md`.

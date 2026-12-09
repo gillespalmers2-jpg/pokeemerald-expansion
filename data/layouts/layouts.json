@@ -9,7 +9,7 @@
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Brinewatch",
       "border_filepath": "data/layouts/PetalburgCity/border.bin",
-      "blockdata_filepath": "data/layouts/PetalburgCity/map.bin",
+      "blockdata_filepath": "data/layouts/BrinewatchTown/map.bin",
       "layout_version": "emerald"
     },
     {
