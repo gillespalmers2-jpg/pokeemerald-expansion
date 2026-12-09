@@ -19,8 +19,13 @@ Run only tests with a name filter:
 
 ```bash
 ./test.sh Spikes
-./test.sh "Stun Spore"
+./test.sh "Hail damage"
 ```
+
+A filter matches the **start** of a test name. `Spikes` runs every test whose
+name starts with `Spikes`. A filter that matches no test is an error, not a
+pass. To run one file, use its full file name, for example
+`./test.sh test/battle/move_effect/spikes.c`.
 
 The first run builds a separate test ROM and takes several minutes. The log is
 saved in `logs/test-<date>-<time>.log`.

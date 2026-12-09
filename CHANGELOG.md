@@ -21,6 +21,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `build.sh`: now saves a build log, copies the ROM to
   `dist/Vethara-dev.gba` and prints the linker memory report.
 - `ROADMAP.md`: stage numbers now match the approved stage plan.
+- `test.sh`: a filter that matches no test now exits with an error instead of
+  a false pass. `TESTING_GUIDE.md` explains the filter rules.
 
 ### Checked (Stage 2)
 - `./doctor.sh`: all checks pass (git warning for uncommitted work is normal).

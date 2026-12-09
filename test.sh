@@ -42,6 +42,10 @@ STATUS=${PIPESTATUS[0]}
 set -e
 
 echo
+if grep -q "No tests found." "$LOG"; then
+  echo "Result: no tests matched the filter. Check the name and try again."
+  exit 2
+fi
 if [ "$STATUS" = 0 ]; then
   echo "Result: all selected tests passed."
 else
