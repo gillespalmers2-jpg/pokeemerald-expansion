@@ -1,6 +1,7 @@
 {
   "group_order": [
     "gMapGroup_TownsAndRoutes",
+    "gMapGroup_Vethara",
     "gMapGroup_IndoorLittleroot",
     "gMapGroup_IndoorOldale",
     "gMapGroup_IndoorDewford",
@@ -1160,5 +1161,18 @@
   ],
   "gMapGroup_IndoorSevenIslandRoute_Frlg": [
     "SevenIsland_SevaultCanyon_House_Frlg"
+  ],
+  "gMapGroup_Vethara": [
+    "BrinewatchTown",
+    "BrinewatchTown_Lab",
+    "BrinewatchTown_PlayerHouse",
+    "BrinewatchTown_PokemonCenter_1F",
+    "BrinewatchTown_Mart",
+    "TidelinePath",
+    "TerracoveTown",
+    "TerracoveTown_Gym",
+    "TerracoveTown_PokemonCenter_1F",
+    "TerracoveTown_Mart",
+    "TerracoveTown_House"
   ]
 }

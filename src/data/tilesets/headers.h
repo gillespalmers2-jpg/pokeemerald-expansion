@@ -52,6 +52,17 @@ const struct Tileset gTileset_Petalburg =
     .callback = InitTilesetAnim_Petalburg,
 };
 
+const struct Tileset gTileset_Brinewatch =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Brinewatch,
+    .palettes = gTilesetPalettes_Brinewatch,
+    .metatiles = gMetatiles_Brinewatch,
+    .metatileAttributes = gMetatileAttributes_Brinewatch,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Rustboro =
 {
     .isCompressed = TRUE,
@@ -104,6 +115,17 @@ const struct Tileset gTileset_Lavaridge =
     .palettes = gTilesetPalettes_Lavaridge,
     .metatiles = gMetatiles_Lavaridge,
     .metatileAttributes = gMetatileAttributes_Lavaridge,
+    .callback = InitTilesetAnim_Lavaridge,
+};
+
+const struct Tileset gTileset_Terracove =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Terracove,
+    .palettes = gTilesetPalettes_Terracove,
+    .metatiles = gMetatiles_Terracove,
+    .metatileAttributes = gMetatileAttributes_Terracove,
     .callback = InitTilesetAnim_Lavaridge,
 };
 

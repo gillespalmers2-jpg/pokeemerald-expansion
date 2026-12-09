@@ -2,6 +2,28 @@
   "layouts_table_label": "gMapLayouts",
   "layouts": [
     {
+      "id": "LAYOUT_BRINEWATCH_TOWN",
+      "name": "BrinewatchTown_Layout",
+      "width": 30,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Brinewatch",
+      "border_filepath": "data/layouts/PetalburgCity/border.bin",
+      "blockdata_filepath": "data/layouts/PetalburgCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TERRACOVE_TOWN",
+      "name": "TerracoveTown_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Terracove",
+      "border_filepath": "data/layouts/LavaridgeTown/border.bin",
+      "blockdata_filepath": "data/layouts/LavaridgeTown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
       "id": "LAYOUT_PETALBURG_CITY",
       "name": "PetalburgCity_Layout",
       "width": 30,
