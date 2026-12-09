@@ -75,6 +75,18 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 - Previews: `docs/stage5-cast-players.png` and
   `docs/stage5-cast-professor.png`.
 
+### Battle environment palettes (5D, first batch)
+
+- `pond_water` palette changed to a crater-lake teal scheme.
+- `rock` palette changed to a terraces ochre scheme.
+- `cave` palette changed to a ruins grey-violet scheme.
+- These palettes are shared by the Emerald Pond, Mountain and Cave battle
+  environments, so every battle in those environments changes. No map, code or
+  save data changed.
+- Preview: `docs/stage5-battle-palettes.png` (48-colour swatches, old and new).
+- A full battle-screen preview needs a running ROM; the static background layer
+  alone does not show the platforms or the text box.
+
 ## 4. Verification
 
 - `./build.sh`: passes after both batches.
@@ -87,6 +99,8 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 - Cast palettes: the six player/rival palette files and the two Birch PNGs
   build cleanly; the Birch portrait and overworld remain 4bpp with 16 colours.
   Other NPC_3 users are unaffected because only Birch's pixels were remapped.
+- Battle palettes: the three 48-colour palettes build cleanly. They were not
+  seen in a running battle; the swatch sheet is the only review.
 
 ## 5. Plan and status
 
@@ -95,7 +109,7 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 | 5A | Audit, report and style guide | Done |
 | 5B | Fix the two sprite defects | Done |
 | 5C | Identity art: title wordmark and cast recolours done; starter art kept (already good) | Done |
-| 5D | Environment kit: biome palette variants, new battle backgrounds, signature tileset | Proposed |
+| 5D | Environment kit: battle palettes done; tileset variants pending | In progress |
 | 5E | UI polish: text box frame, battle UI accents, Pokédex header | Proposed |
 
 Rules for every later asset are in `ART_DIRECTION.md`.

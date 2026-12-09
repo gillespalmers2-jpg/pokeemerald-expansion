@@ -23,6 +23,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   trainer and overworld palettes to crimson/gold; both reflections updated.
 - Birch: intro portrait palette to teal/navy; overworld pixels remapped inside
   the shared NPC_3 palette, so other NPCs keep their colours.
+- Battle environment palettes: pond water to crater-lake teal, rock to terraces
+  ochre, cave to ruins violet. This affects every battle that uses those three
+  Emerald environments.
 - `ROADMAP.md` and `DESIGN.md`: graphics inserted as Stage 5; later stages
   renumbered.
 
@@ -33,6 +36,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Cast art: build passes after the palette changes; the 16-colour PNGs remain
   valid. Review previews: `docs/stage5-cast-players.png` and
   `docs/stage5-cast-professor.png`. Not yet seen in a running game.
+- Battle palettes: each 48-colour palette remains complete; build passes. Review
+  swatches: `docs/stage5-battle-palettes.png`. Not yet seen in a running battle.
 - Review previews: `docs/stage5-defect-fixes.png` and
   `docs/stage5-title-wordmark.png`. Not yet seen in a running battle or on the
   running title screen.

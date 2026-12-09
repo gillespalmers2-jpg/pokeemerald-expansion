@@ -38,7 +38,8 @@ Status: `[ ]` not started, `[~]` in progress, `[x]` done.
 - [x] Fix the Gmax Flapple front, back and icon art.
 - [x] Fix the Palafin back sprite.
 - [x] Title wordmark and cast recolours (player, rival, professor).
-- [ ] Environment palette variants and new battle backgrounds.
+- [x] Battle background palettes: crater lake, terraces and ruins.
+- [ ] Tileset palette variants for Vethara maps.
 - [ ] UI polish.
 
 ## Stage 6 — Identity
