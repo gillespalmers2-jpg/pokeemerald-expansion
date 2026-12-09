@@ -32,6 +32,8 @@ tools/compresSmol/
 Thumbs.db
 build/
 .toolchain/
+dist/
+logs/
 .DS_Store
 *.ddump
 .idea/

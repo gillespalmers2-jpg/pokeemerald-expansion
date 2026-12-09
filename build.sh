@@ -3,7 +3,8 @@
 #
 # Usage:
 #   ./build.sh            build pokeemerald.gba
-#   ./build.sh check      run the automated tests instead
+#   ./build.sh release    build a release ROM (LTO, slower)
+#   ./build.sh check      run the automated tests
 #   ./build.sh clean      remove build output
 #
 # The workspace has no admin rights, so the ARM compiler and libpng live in
@@ -25,14 +26,24 @@ fi
 
 if ! command -v arm-none-eabi-gcc >/dev/null 2>&1; then
   echo "error: arm-none-eabi-gcc was not found."
-  echo "Install it, or put the toolchain in .toolchain/arm/."
+  echo "Run ./setup_env.sh, or install the compiler."
   exit 1
 fi
 
 JOBS="${JOBS:-$(nproc 2>/dev/null || echo 2)}"
-make -j"$JOBS" "$@"
+mkdir -p logs dist
 
-if [ -f pokeemerald.gba ]; then
+make -j"$JOBS" "$@" 2>&1 | tee logs/build-last.log
+
+# A release build writes a different file name.
+ROM="pokeemerald.gba"
+case " $* " in
+  *" release "*) ROM="pokeemerald-release.gba" ;;
+esac
+
+if [ -f "$ROM" ]; then
+  cp "$ROM" dist/Vethara-dev.gba
   echo
-  echo "ROM ready: pokeemerald.gba ($(( $(wc -c < pokeemerald.gba) / 1048576 )) MB)"
+  echo "ROM ready: dist/Vethara-dev.gba ($(wc -c < "$ROM") bytes)"
+  grep "ROM:" logs/build-last.log | tail -1
 fi
