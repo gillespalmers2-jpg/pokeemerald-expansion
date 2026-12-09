@@ -2,7 +2,7 @@ TerracoveTown_Gym_MapScripts::
 	.byte 0
 
 TerracoveTown_Gym_EventScript_Marl::
-	trainerbattle_single TRAINER_ROXANNE_1, TerracoveTown_Gym_Text_MarlIntro, TerracoveTown_Gym_Text_MarlDefeat, TerracoveTown_Gym_EventScript_MarlDefeated, NO_MUSIC
+	trainerbattle_single TRAINER_VETHARA_MARL, TerracoveTown_Gym_Text_MarlIntro, TerracoveTown_Gym_Text_MarlDefeat, TerracoveTown_Gym_EventScript_MarlDefeated, NO_MUSIC
 	msgbox TerracoveTown_Gym_Text_MarlPostBattle, MSGBOX_DEFAULT
 	release
 	end

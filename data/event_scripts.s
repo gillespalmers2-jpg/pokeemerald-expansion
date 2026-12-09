@@ -155,6 +155,7 @@ gStdScripts_End::
 	.include "data/maps/BrinewatchTown_PokemonCenter_1F/scripts.inc"
 	.include "data/maps/BrinewatchTown_Mart/scripts.inc"
 	.include "data/maps/TidelinePath/scripts.inc"
+	.include "data/maps/TideboundCave/scripts.inc"
 	.include "data/maps/TerracoveTown/scripts.inc"
 	.include "data/maps/TerracoveTown_Gym/scripts.inc"
 	.include "data/maps/TerracoveTown_PokemonCenter_1F/scripts.inc"
