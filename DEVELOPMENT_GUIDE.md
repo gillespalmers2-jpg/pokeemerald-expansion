@@ -53,7 +53,9 @@ Our design documents are in the project root:
 
 - `master` holds approved milestones only.
 - I work on this chat branch and push it to GitHub.
-- Each approved stage ends with a commit and a tag, for example `stage-2-env`.
+- Each approved stage ends with a commit. I add a local tag, for example
+  `stage-2-env`. GitHub receives the commit, but the cloud tool cannot push a
+  tag. The commit is the real backup. The tag is a local marker.
 - Commit messages use `type: short summary`.
   Types: `feat`, `fix`, `docs`, `build`, `test`, `chore`.
 - I never force push and I never delete your work.
