@@ -5,6 +5,28 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (Stage 5 — Graphical overhaul)
+- `GRAPHICS_REPORT.md`: full visual inventory, the two sprite defects and the
+  staged improvement plan.
+- `ART_DIRECTION.md`: palette, frame, outline and source rules for all art.
+- New Gmax Flapple front, back and icon art; it no longer shares Appletun's
+  sprite.
+- New Palafin back sprite; it no longer shares Finizen's back.
+
+### Changed (Stage 5)
+- `graphics/pokemon/flapple/gmax/front.png`, `back.png` and `icon.png`
+  replaced.
+- `graphics/pokemon/palafin/back.png` replaced.
+- `ROADMAP.md` and `DESIGN.md`: graphics inserted as Stage 5; later stages
+  renumbered.
+
+### Checked (Stage 5)
+- Palette order: every new PNG's PLTE matches its `.pal`; the icon uses shared
+  icon palette 1.
+- `./build.sh` passes. ROM 27,082,016 B of 32 MB (80.71%), 6.2 MB free.
+- Review preview: `docs/stage5-defect-fixes.png`. Not yet seen in a running
+  battle.
+
 ### Added (Stage 4 — Battle system)
 - `BATTLE_SYSTEM_REPORT.md`: audit of all battle systems, the four gimmicks
   and the known edge cases.

@@ -1,7 +1,7 @@
 # Vethara — Design Document
 
 This document records the approved vision. It grows in stages. The current
-stage is **Stage 5 (identity)**. Story details marked *draft* are not final.
+stage is **Stage 5 (graphical overhaul)**. Story details marked *draft* are not final.
 
 ## 1. Vision
 
@@ -11,7 +11,7 @@ A complete, original Pokémon game on the GBA:
 - An original story with a classic adventure tone.
 - Pokémon from every generation, already switched on in the engine.
 - Modern battle mechanics from pokeemerald-expansion.
-- Quality-of-life features, chosen in Stage 5.
+- Quality-of-life features, chosen in Stage 10.
 - Link battles and trades where the hardware allows.
 
 ## 2. Region: Vethara

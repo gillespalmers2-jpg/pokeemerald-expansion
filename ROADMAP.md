@@ -31,32 +31,42 @@ Status: `[ ]` not started, `[~]` in progress, `[x]` done.
 - [x] Three cross-gimmick double-battle tests added.
 - Check: gimmick tests pass; full suite has 0 failures.
 
-## Stage 5 — Identity
+## Stage 5 — Graphical overhaul
+- [x] Audit of Pokémon, trainer, overworld, tileset, background, animation
+      and UI art.
+- [x] `GRAPHICS_REPORT.md` and `ART_DIRECTION.md`.
+- [x] Fix the Gmax Flapple front, back and icon art.
+- [x] Fix the Palafin back sprite.
+- [ ] Identity art: title screen, logo, player, rival and professor.
+- [ ] Environment palette variants and new battle backgrounds.
+- [ ] UI polish.
+
+## Stage 6 — Identity
 - [ ] New game title and title-screen text.
 - [ ] Region name Vethara in game text and Pokédex.
 - [ ] Starters: Rowlet, Fennekin, Totodile in the lab.
 - [ ] Player and rival names, professor name.
 - [ ] First town (Brinewatch) with the lab and the starter choice.
 
-## Stage 6 — Playable slice (demo v0.1)
+## Stage 7 — Playable slice (demo v0.1)
 - [ ] Brinewatch, one route, one dungeon entrance.
 - [ ] Wild encounters with a regional dex subset.
 - [ ] One rival battle and one trainer battle.
 - [ ] Healing, shops and basic items.
 
-## Stage 7 — Region (in chapters)
+## Stage 8 — Region (in chapters)
 - [ ] Towns, routes, gyms and dungeons, chapter by chapter.
 - [ ] Regional dex and encounter tables.
 - [ ] Map previews sent for approval before each chapter is built.
 
-## Stage 8 — Story
+## Stage 9 — Story
 - [ ] Full script, events and cutscenes.
 - [ ] Rival arc, Stillwater Order, legendary quest.
 - [ ] Post-game.
 
-## Stage 9 — Quality of life
+## Stage 10 — Quality of life
 - [ ] Choose settings with the owner: fast battles, reusable TMs, etc.
 
-## Stage 10 — Online
+## Stage 11 — Online
 - [ ] Test link battles and trades between two copies.
 - [ ] Report what the hardware allows.
