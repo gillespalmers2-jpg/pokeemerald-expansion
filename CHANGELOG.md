@@ -17,15 +17,25 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `graphics/pokemon/flapple/gmax/front.png`, `back.png` and `icon.png`
   replaced.
 - `graphics/pokemon/palafin/back.png` replaced.
+- `graphics/title_screen/emerald_version.png` replaced with the Vethara
+  wordmark (128×32, 8bpp, 16 colours).
+- Cast recolours: Brendan trainer and overworld palettes to teal/navy; May
+  trainer and overworld palettes to crimson/gold; both reflections updated.
+- Birch: intro portrait palette to teal/navy; overworld pixels remapped inside
+  the shared NPC_3 palette, so other NPCs keep their colours.
 - `ROADMAP.md` and `DESIGN.md`: graphics inserted as Stage 5; later stages
   renumbered.
 
 ### Checked (Stage 5)
-- Palette order: every new PNG's PLTE matches its `.pal`; the icon uses shared
-  icon palette 1.
-- `./build.sh` passes. ROM 27,082,016 B of 32 MB (80.71%), 6.2 MB free.
-- Review preview: `docs/stage5-defect-fixes.png`. Not yet seen in a running
-  battle.
+- Palette order: every new sprite PNG's PLTE matches its `.pal`; the icon uses
+  shared icon palette 1. The title banner is 8bpp with a 16-colour palette.
+- `./build.sh` passes. ROM 27,080,968 B of 32 MB (80.71%), 6.2 MB free.
+- Cast art: build passes after the palette changes; the 16-colour PNGs remain
+  valid. Review previews: `docs/stage5-cast-players.png` and
+  `docs/stage5-cast-professor.png`. Not yet seen in a running game.
+- Review previews: `docs/stage5-defect-fixes.png` and
+  `docs/stage5-title-wordmark.png`. Not yet seen in a running battle or on the
+  running title screen.
 
 ### Added (Stage 4 — Battle system)
 - `BATTLE_SYSTEM_REPORT.md`: audit of all battle systems, the four gimmicks

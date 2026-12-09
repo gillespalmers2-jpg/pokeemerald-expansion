@@ -37,7 +37,9 @@ folder have no front.
 
 No other duplicate groups were found in fronts, backs, icons or overworld art.
 
-## 3. Changes (Stage 5B)
+## 3. Changes (Stage 5B and 5C)
+
+### Sprite corrections (5B)
 
 - New Gmax Flapple front (64×64), back (64×64) and icon (32×64).
   - Front and back use `graphics/pokemon/flapple/gmax/normal.pal` and
@@ -49,15 +51,42 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 - Palette index order checked: each PNG's PLTE matches its `.pal` exactly.
 - Preview: `docs/stage5-defect-fixes.png`.
 
+### Title wordmark (5C, first piece)
+
+- `graphics/title_screen/emerald_version.png` replaced with a 128×32, 8bpp
+  **VETHARA** wordmark: gold letters, navy outline, blue shadow, 16 colours.
+- The title screen draws the banner as two 64×32 sprites at x=98 and x=162,
+  y=66. The replacement keeps the same size and split, so no code changed.
+- Preview: `docs/stage5-title-wordmark.png`.
+
+### Cast recolours (5C)
+
+- Brendan: trainer pic and overworld palettes changed to teal/navy, gold
+  accents; reflection palette updated.
+- May: trainer pic and overworld palettes changed to crimson/gold, navy
+  shorts; reflection palette updated.
+- Birch: intro portrait palette changed to a teal coat and navy shirt; the
+  overworld sprite's coat and shirt indices were remapped inside the shared
+  NPC_3 palette. Other NPCs that use NPC_3 are unchanged.
+- The player and rival share the Brendan/May graphics. Whichever character is
+  chosen is the player and the other is the rival, so the pair is always teal
+  plus crimson. A fully independent rival palette needs duplicate trainer and
+  overworld data; that is left for the identity stage.
+- Previews: `docs/stage5-cast-players.png` and
+  `docs/stage5-cast-professor.png`.
+
 ## 4. Verification
 
-- `./build.sh`: passes.
-- ROM: 27,082,016 B of 32 MB (80.71%), 6.2 MB free. The four new sprites add
-  308 bytes net.
+- `./build.sh`: passes after both batches.
+- ROM: 27,080,968 B of 32 MB (80.71%), 6.2 MB free. The title art is 1,048
+  bytes smaller than the old banner; the sprite fixes add 308 bytes.
 - The converted `.4bpp` files build cleanly and the icon compresses with
   `rl_compress`.
-- **Not yet checked in a running battle.** The review used the 4× PNG preview
-  only. In-game front/back/icon appearance still needs a visual check.
+- **Not yet checked in a running battle, on the running title screen, or in a
+  running overworld.** All reviews used PNG previews only.
+- Cast palettes: the six player/rival palette files and the two Birch PNGs
+  build cleanly; the Birch portrait and overworld remain 4bpp with 16 colours.
+  Other NPC_3 users are unaffected because only Birch's pixels were remapped.
 
 ## 5. Plan and status
 
@@ -65,13 +94,24 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 | --- | --- | --- |
 | 5A | Audit, report and style guide | Done |
 | 5B | Fix the two sprite defects | Done |
-| 5C | Identity art: logo, title screen, player, rival, professor, starter polish | Proposed |
+| 5C | Identity art: title wordmark and cast recolours done; starter art kept (already good) | Done |
 | 5D | Environment kit: biome palette variants, new battle backgrounds, signature tileset | Proposed |
 | 5E | UI polish: text box frame, battle UI accents, Pokédex header | Proposed |
 
 Rules for every later asset are in `ART_DIRECTION.md`.
 
-## 6. Limits
+## 6. Cast art constraints
+
+- The player and the rival use the same Brendan/May trainer graphics. The
+  recolour makes Brendan teal and May crimson; the chosen character is the
+  player and the other is the rival, so the pair is always distinct. A fixed
+  colour per role would need duplicate trainer pics and data.
+- The professor has an overworld sprite and an intro portrait, but no trainer
+  pic. A new professor portrait must be wired into the intro or trainer card.
+- Birch's overworld shares the NPC_3 palette with other NPCs. His pixels were
+  remapped to navy indices; the shared palette itself was not changed.
+
+## 7. Limits
 
 - A full redraw of 1,000+ Pokémon is not practical. It would cost months, risk
   a mixed style, and add little over the current complete DS-style set.

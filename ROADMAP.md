@@ -37,7 +37,7 @@ Status: `[ ]` not started, `[~]` in progress, `[x]` done.
 - [x] `GRAPHICS_REPORT.md` and `ART_DIRECTION.md`.
 - [x] Fix the Gmax Flapple front, back and icon art.
 - [x] Fix the Palafin back sprite.
-- [ ] Identity art: title screen, logo, player, rival and professor.
+- [x] Title wordmark and cast recolours (player, rival, professor).
 - [ ] Environment palette variants and new battle backgrounds.
 - [ ] UI polish.
 
