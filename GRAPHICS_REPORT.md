@@ -87,6 +87,20 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 - A full battle-screen preview needs a running ROM; the static background layer
   alone does not show the platforms or the text box.
 
+### Tileset palette variants (5D)
+
+- `brinewatch`: a copy of the Petalburg tileset with all 16 palettes shifted to
+  a coastal teal scheme.
+- `terracove`: a copy of the Lavaridge tileset with all 16 palettes shifted to
+  terracotta and ochre.
+- `oldbell`: a copy of the Cave tileset with all 16 palettes shifted to
+  grey-violet ruins stone.
+- Each copy keeps `tiles.png`, `metatiles.bin`, `metatile_attributes.bin`, the
+  palettes and any animation folder.
+- No layout uses the copies yet, so the build does not include them and the ROM
+  is unchanged. Registering them belongs to the first Vethara map layouts.
+- Preview: `docs/stage5-tileset-variants.png` (metatile sheets, before/after).
+
 ## 4. Verification
 
 - `./build.sh`: passes after both batches.
@@ -109,7 +123,7 @@ No other duplicate groups were found in fronts, backs, icons or overworld art.
 | 5A | Audit, report and style guide | Done |
 | 5B | Fix the two sprite defects | Done |
 | 5C | Identity art: title wordmark and cast recolours done; starter art kept (already good) | Done |
-| 5D | Environment kit: battle palettes done; tileset variants pending | In progress |
+| 5D | Environment kit: battle palettes and three tileset variants done; layout use pending | Done (kit) |
 | 5E | UI polish: text box frame, battle UI accents, Pokédex header | Proposed |
 
 Rules for every later asset are in `ART_DIRECTION.md`.

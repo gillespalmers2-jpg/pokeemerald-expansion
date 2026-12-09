@@ -39,7 +39,8 @@ Status: `[ ]` not started, `[~]` in progress, `[x]` done.
 - [x] Fix the Palafin back sprite.
 - [x] Title wordmark and cast recolours (player, rival, professor).
 - [x] Battle background palettes: crater lake, terraces and ruins.
-- [ ] Tileset palette variants for Vethara maps.
+- [x] Tileset palette variants: Brinewatch, Terracove and Oldbell.
+- [ ] Use the variants in the first Vethara map layouts.
 - [ ] UI polish.
 
 ## Stage 6 — Identity

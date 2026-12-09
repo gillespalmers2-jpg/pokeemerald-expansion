@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added (Stage 5 — Graphical overhaul)
+- Three Vethara tileset palette variants: `brinewatch` (from `petalburg`),
+  `terracove` (from `lavaridge`) and `oldbell` (from `cave`). Each keeps the
+  original tiles, metatiles, attributes and animation folders.
 - `GRAPHICS_REPORT.md`: full visual inventory, the two sprite defects and the
   staged improvement plan.
 - `ART_DIRECTION.md`: palette, frame, outline and source rules for all art.
@@ -38,6 +41,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `docs/stage5-cast-professor.png`. Not yet seen in a running game.
 - Battle palettes: each 48-colour palette remains complete; build passes. Review
   swatches: `docs/stage5-battle-palettes.png`. Not yet seen in a running battle.
+- Tileset variants: the three folders contain valid 16-colour palette sets,
+  but no layout uses them yet, so the build does not compile them and the ROM
+  is unchanged. Preview: `docs/stage5-tileset-variants.png`.
 - Review previews: `docs/stage5-defect-fixes.png` and
   `docs/stage5-title-wordmark.png`. Not yet seen in a running battle or on the
   running title screen.
