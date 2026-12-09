@@ -5,6 +5,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (Stage 3 — Pokédex completeness)
+- `POKEDEX_REPORT.md`: full audit of species, forms, art, cries and
+descriptions, with sources and the unreleased Gen 10 starters.
+
+### Checked (Stage 3)
+- 1,025 of 1,025 released species present, through Pecharunt #1025.
+- 50 of 50 Z-A, Mega Dimension and Eternal Floette forms present.
+- 0 missing front-sprite files. 1,159 cries.
+- Species tests 8/8 pass, including "Every species has a description".
+- Teachable-move test 1/1 passes.
+- No data or save change, so saves are not affected.
+
 ### Added (Stage 2 — Development environment)
 - `setup_env.sh`: rebuilds the local ARM compiler, zlib and libpng.
 - `doctor.sh`: checks every tool, library, tool binary and the git state.
