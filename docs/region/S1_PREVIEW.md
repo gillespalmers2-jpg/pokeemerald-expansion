@@ -35,11 +35,13 @@ screenshots.
 - Ring Tide Overlook sign on Tideline Path, a visible Tidebound Cave mouth
   and a cave sign in Brinewatch.
 - New-game spawn moved to Brinewatch.
+- Map sections for Brinewatch Town, Tideline Path, Terracove Town and Tidebound
+  Cave, so map-name popups no longer show SPECIAL AREA for these maps.
 - `tools/render_map.py` and `tools/validate_region.py` for previews and checks.
 
 ## Checks run
 
-- `./build.sh`: pass. ROM 27,112,572 B (80.80% of 32 MB).
+- `./build.sh`: pass. ROM 27,112,668 B (80.80% of 32 MB).
 - `python3 tools/validate_region.py`: 12 maps, all reachable from
   `MAP_BRINEWATCH_TOWN`; layouts, warp targets, script labels and object flags
   pass.
@@ -51,5 +53,5 @@ The map renders are also not collision or event tests.
 
 ## Still to do before Section 1 is complete
 
-- Add Vethara region-map sections and names.
-- Run the manual walkthrough checklist in `REGION_DESIGN.md`.
+- Run the manual walkthrough checklist in `REGION_DESIGN.md` on hardware or
+  an emulator.

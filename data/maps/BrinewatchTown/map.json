@@ -4,7 +4,7 @@
   "layout": "LAYOUT_BRINEWATCH_TOWN",
   "music": "MUS_PETALBURG",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_SPECIAL_AREA",
+  "region_map_section": "MAPSEC_BRINEWATCH_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
   "map_type": "MAP_TYPE_TOWN",
