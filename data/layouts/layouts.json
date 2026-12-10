@@ -15,12 +15,12 @@
     {
       "id": "LAYOUT_TERRACOVE_TOWN",
       "name": "TerracoveTown_Layout",
-      "width": 20,
-      "height": 20,
+      "width": 30,
+      "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Terracove",
       "border_filepath": "data/layouts/LavaridgeTown/border.bin",
-      "blockdata_filepath": "data/layouts/LavaridgeTown/map.bin",
+      "blockdata_filepath": "data/layouts/TerracoveTown/map.bin",
       "layout_version": "emerald"
     },
     {
@@ -9345,6 +9345,17 @@
       "border_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa_Frlg/map.bin",
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_TIDELINE_PATH",
+      "name": "TidelinePath_Layout",
+      "width": 25,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Route101/border.bin",
+      "blockdata_filepath": "data/layouts/TidelinePath/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

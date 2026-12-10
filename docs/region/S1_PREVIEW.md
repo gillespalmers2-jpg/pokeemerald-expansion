@@ -23,9 +23,11 @@ screenshots.
 - Brinewatch Lab with Professor Birch and three starter Poké Balls
   (Rowlet, Fennekin, Totodile).
 - Working Center healing and Mart counters in Brinewatch and Terracove.
-- Tideline Path with a coastal wild encounter table (Bunnelby, Zigzagoon,
-  Wingull, Shellos, Krabby, levels 3–7), two trainers and a tidekeeper event.
-- Terracove Town with gym, Center, Mart and house warps.
+- Tideline Path, now a hand-built 25×40 map, with a coastal wild encounter
+  table (Bunnelby, Zigzagoon, Wingull, Shellos, Krabby, levels 3–7), two
+  trainers and a tidekeeper event.
+- Terracove Town, now a hand-built 30×30 map, with gym, Center, Mart and
+  house warps.
 - Terracove Gym with custom leader Marl, three gym trainers, the Terrace
   Badge, TM Rock Tomb and a working exit.
 - Tidebound Cave, entered from the Brinewatch harbour edge, with its own cave
@@ -37,7 +39,7 @@ screenshots.
 
 ## Checks run
 
-- `./build.sh`: pass. ROM 27,109,532 B (80.79% of 32 MB).
+- `./build.sh`: pass. ROM 27,112,572 B (80.80% of 32 MB).
 - `python3 tools/validate_region.py`: 12 maps, all reachable from
   `MAP_BRINEWATCH_TOWN`; layouts, warp targets, script labels and object flags
   pass.
@@ -49,6 +51,5 @@ The map renders are also not collision or event tests.
 
 ## Still to do before Section 1 is complete
 
-- Build the custom 25×40 Route 1 and 30×30 Terracove layouts.
 - Add Vethara region-map sections and names.
 - Run the manual walkthrough checklist in `REGION_DESIGN.md`.
